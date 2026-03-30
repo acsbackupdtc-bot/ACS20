@@ -1,0 +1,127 @@
+/* ==================================================
+   ERP - Estilos para Modais
+   ================================================== */
+
+/* 🔹 Estilo geral para modais ERP */
+.erp-modal .modal-header {
+  font-weight: bold;
+  border-bottom: 2px solid #ddd;
+}
+
+.erp-modal .modal-body {
+  font-size: 1rem;
+  color: #333;
+  padding: 1rem 1.5rem; /* menos altura, mais largura */
+}
+
+/* 🔹 Texto de aviso crítico */
+.erp-warning-text {
+  color: #b71c1c;
+  font-weight: bold;
+  font-size: 0.9rem;
+  margin-top: 8px;
+}
+
+/* ==================================================
+   Modal de Exclusão
+   ================================================== */
+#erp-confirm-modal .modal-dialog {
+  max-width: 600px;   /* 👈 mais largo, formato retangular */
+}
+
+#erp-confirm-modal .modal-content {
+  border-radius: 8px; /* cantos arredondados */
+}
+
+#erp-confirm-modal .modal-header {
+  background-color: #b71c1c; /* vermelho forte */
+  color: #fff;
+  padding: 0.75rem 1rem;
+}
+
+#erp-confirm-modal .modal-title {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+/* Botões centralizados */
+#erp-confirm-modal .modal-footer {
+  justify-content: center;
+  gap: 20px;
+  padding: 0.75rem 1rem;
+}
+
+/* Botão Excluir com ícone e animação */
+#erp-confirm-modal .btn-danger {
+  background-color: #d32f2f;
+  border-color: #c62828;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+#erp-confirm-modal .btn-danger i {
+  margin-right: 6px;
+}
+
+#erp-confirm-modal .btn-danger:hover {
+  background-color: #b71c1c;
+  border-color: #7f0000;
+  transform: scale(1.05);
+}
+
+/* Botão Cancelar */
+#erp-confirm-modal .btn-secondary {
+  background-color: #e0e0e0;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+#erp-confirm-modal .btn-secondary:hover {
+  background-color: #bdbdbd;
+}
+
+/* ==================================================
+   Modal de Sucesso
+   ================================================== */
+#erp-success-modal .modal-dialog {
+  max-width: 600px;   /* mesmo formato retangular */
+}
+
+#erp-success-modal .modal-content {
+  border-radius: 8px; /* cantos arredondados */
+}
+
+#erp-success-modal .modal-header {
+  background-color: #2e7d32; /* verde forte */
+  color: #fff;
+  padding: 0.75rem 1rem;
+}
+
+#erp-success-modal .modal-title {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+#erp-success-modal .modal-footer {
+  justify-content: center;
+  gap: 20px;
+  padding: 0.75rem 1rem;
+}
+
+/* Botão Ok com ícone e animação */
+#erp-success-modal .btn-success {
+  background-color: #388e3c;
+  border-color: #2e7d32;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+#erp-success-modal .btn-success i {
+  margin-right: 6px;
+}
+
+#erp-success-modal .btn-success:hover {
+  background-color: #1b5e20;
+  border-color: #1b5e20;
+  transform: scale(1.05);
+}

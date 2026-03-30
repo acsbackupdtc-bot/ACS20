@@ -1,0 +1,66 @@
+[30-Mar-2026 18:46:36 UTC] ❌ Erro: acesso negado ou dados inválidos em item filho ';teste;selprodutoestoquesimp'
+[30-Mar-2026 18:50:44 UTC] ❌ Erro: acesso negado ou dados inválidos em item filho ';teste;selprodutoestoquesimp'
+[30-Mar-2026 18:55:01 UTC] ❌ Erro: acesso negado ou dados inválidos em item filho ';teste;selprodutoestoquesimp'
+[30-Mar-2026 18:55:41 UTC] ❌ Erro: acesso negado ou dados inválidos em item filho ';teste;selprodutoestoquesimp'
+[30-Mar-2026 18:56:05 UTC] ❌ Erro: acesso negado ou dados inválidos em item filho ';teste;selprodutoestoquesimp'
+[30-Mar-2026 18:56:17 UTC] ❌ Erro: acesso negado ou dados inválidos em item filho ';teste;selprodutoestoquesimp'
+[30-Mar-2026 18:57:01 UTC] ❌ Erro: acesso negado ou dados inválidos em item filho ';teste;selprodutoestoquesimp'
+[30-Mar-2026 18:57:26 UTC] ❌ Erro: acesso negado ou dados inválidos em item filho ';teste;selprodutoestoquesimp'
+[30-Mar-2026 18:57:56 UTC] ❌ Erro ao executar comando: SQLSTATE[23000]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'ID', table 'BemaTintas.dbo.Banco'; column does not allow nulls. INSERT fails. | SQL: INSERT INTO BANCO (ATIVO, BA_IDTABELA14, BA_BANCO, NOME, BA_AGENCIA, BA_CONTA, BA_CARTEIRA, BA_CEDENTE, BA_CODIGO, BA_CPFCNPJ, BA_CONVENIO, BA_AGENCIADV, BA_INSTRUCAO)
+                VALUES (:ativo, :ba_idtabela14, :ba_banco, :nome, :ba_agencia, :ba_conta, :ba_carteira, :ba_cedente, :ba_codigo, :ba_cpfcnpj, :ba_convenio, :ba_agenciadv, :ba_instrucao)
+[30-Mar-2026 18:57:56 UTC] ❌ Erro ao executar comando: SQLSTATE[23000]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'ID', table 'BemaTintas.dbo.Banco'; column does not allow nulls. INSERT fails. | SQL: INSERT INTO BANCO (ATIVO, BA_IDTABELA14, BA_BANCO, NOME, BA_AGENCIA, BA_CONTA, BA_CARTEIRA, BA_CEDENTE, BA_CODIGO, BA_CPFCNPJ, BA_CONVENIO, BA_AGENCIADV, BA_INSTRUCAO)
+                VALUES (:ativo, :ba_idtabela14, :ba_banco, :nome, :ba_agencia, :ba_conta, :ba_carteira, :ba_cedente, :ba_codigo, :ba_cpfcnpj, :ba_convenio, :ba_agenciadv, :ba_instrucao)
+[30-Mar-2026 18:57:56 UTC] ❌ Erro ao executar comando: SQLSTATE[23000]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'ID', table 'BemaTintas.dbo.Banco'; column does not allow nulls. INSERT fails. | SQL: INSERT INTO BANCO (ATIVO, BA_IDTABELA14, BA_BANCO, NOME, BA_AGENCIA, BA_CONTA, BA_CARTEIRA, BA_CEDENTE, BA_CODIGO, BA_CPFCNPJ, BA_CONVENIO, BA_AGENCIADV, BA_INSTRUCAO)
+                VALUES (:ativo, :ba_idtabela14, :ba_banco, :nome, :ba_agencia, :ba_conta, :ba_carteira, :ba_cedente, :ba_codigo, :ba_cpfcnpj, :ba_convenio, :ba_agenciadv, :ba_instrucao)
+[30-Mar-2026 18:57:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method Database::lastInsertId() in C:\wamp64\www\ACSWeb_20\app\models\BancoModel.php:185
+Stack trace:
+#0 C:\wamp64\www\ACSWeb_20\app\controllers\BancoController.php(80): BancoModel->inserir(Array)
+#1 C:\wamp64\www\ACSWeb_20\public\index.php(143): BancoController->salvarBanco()
+#2 {main}
+  thrown in C:\wamp64\www\ACSWeb_20\app\models\BancoModel.php on line 185
+[30-Mar-2026 18:57:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method Database::lastInsertId() in C:\wamp64\www\ACSWeb_20\app\models\BancoModel.php:185
+Stack trace:
+#0 C:\wamp64\www\ACSWeb_20\app\controllers\BancoController.php(80): BancoModel->inserir(Array)
+#1 C:\wamp64\www\ACSWeb_20\public\index.php(143): BancoController->salvarBanco()
+#2 {main}
+  thrown in C:\wamp64\www\ACSWeb_20\app\models\BancoModel.php on line 185
+[30-Mar-2026 18:57:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method Database::lastInsertId() in C:\wamp64\www\ACSWeb_20\app\models\BancoModel.php:185
+Stack trace:
+#0 C:\wamp64\www\ACSWeb_20\app\controllers\BancoController.php(80): BancoModel->inserir(Array)
+#1 C:\wamp64\www\ACSWeb_20\public\index.php(143): BancoController->salvarBanco()
+#2 {main}
+  thrown in C:\wamp64\www\ACSWeb_20\app\models\BancoModel.php on line 185
+[30-Mar-2026 18:57:56 UTC] ❌ Erro ao executar comando: SQLSTATE[23000]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'ID', table 'BemaTintas.dbo.Banco'; column does not allow nulls. INSERT fails. | SQL: INSERT INTO BANCO (ATIVO, BA_IDTABELA14, BA_BANCO, NOME, BA_AGENCIA, BA_CONTA, BA_CARTEIRA, BA_CEDENTE, BA_CODIGO, BA_CPFCNPJ, BA_CONVENIO, BA_AGENCIADV, BA_INSTRUCAO)
+                VALUES (:ativo, :ba_idtabela14, :ba_banco, :nome, :ba_agencia, :ba_conta, :ba_carteira, :ba_cedente, :ba_codigo, :ba_cpfcnpj, :ba_convenio, :ba_agenciadv, :ba_instrucao)
+[30-Mar-2026 18:57:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method Database::lastInsertId() in C:\wamp64\www\ACSWeb_20\app\models\BancoModel.php:185
+Stack trace:
+#0 C:\wamp64\www\ACSWeb_20\app\controllers\BancoController.php(80): BancoModel->inserir(Array)
+#1 C:\wamp64\www\ACSWeb_20\public\index.php(143): BancoController->salvarBanco()
+#2 {main}
+  thrown in C:\wamp64\www\ACSWeb_20\app\models\BancoModel.php on line 185
+[30-Mar-2026 18:57:57 UTC] ❌ Erro ao executar comando: SQLSTATE[23000]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'ID', table 'BemaTintas.dbo.Banco'; column does not allow nulls. INSERT fails. | SQL: INSERT INTO BANCO (ATIVO, BA_IDTABELA14, BA_BANCO, NOME, BA_AGENCIA, BA_CONTA, BA_CARTEIRA, BA_CEDENTE, BA_CODIGO, BA_CPFCNPJ, BA_CONVENIO, BA_AGENCIADV, BA_INSTRUCAO)
+                VALUES (:ativo, :ba_idtabela14, :ba_banco, :nome, :ba_agencia, :ba_conta, :ba_carteira, :ba_cedente, :ba_codigo, :ba_cpfcnpj, :ba_convenio, :ba_agenciadv, :ba_instrucao)
+[30-Mar-2026 18:57:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method Database::lastInsertId() in C:\wamp64\www\ACSWeb_20\app\models\BancoModel.php:185
+Stack trace:
+#0 C:\wamp64\www\ACSWeb_20\app\controllers\BancoController.php(80): BancoModel->inserir(Array)
+#1 C:\wamp64\www\ACSWeb_20\public\index.php(143): BancoController->salvarBanco()
+#2 {main}
+  thrown in C:\wamp64\www\ACSWeb_20\app\models\BancoModel.php on line 185
+[30-Mar-2026 18:57:57 UTC] ❌ Erro ao executar comando: SQLSTATE[23000]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'ID', table 'BemaTintas.dbo.Banco'; column does not allow nulls. INSERT fails. | SQL: INSERT INTO BANCO (ATIVO, BA_IDTABELA14, BA_BANCO, NOME, BA_AGENCIA, BA_CONTA, BA_CARTEIRA, BA_CEDENTE, BA_CODIGO, BA_CPFCNPJ, BA_CONVENIO, BA_AGENCIADV, BA_INSTRUCAO)
+                VALUES (:ativo, :ba_idtabela14, :ba_banco, :nome, :ba_agencia, :ba_conta, :ba_carteira, :ba_cedente, :ba_codigo, :ba_cpfcnpj, :ba_convenio, :ba_agenciadv, :ba_instrucao)
+[30-Mar-2026 18:57:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method Database::lastInsertId() in C:\wamp64\www\ACSWeb_20\app\models\BancoModel.php:185
+Stack trace:
+#0 C:\wamp64\www\ACSWeb_20\app\controllers\BancoController.php(80): BancoModel->inserir(Array)
+#1 C:\wamp64\www\ACSWeb_20\public\index.php(143): BancoController->salvarBanco()
+#2 {main}
+  thrown in C:\wamp64\www\ACSWeb_20\app\models\BancoModel.php on line 185
+[30-Mar-2026 18:57:57 UTC] ❌ Erro ao executar comando: SQLSTATE[23000]: [Microsoft][ODBC Driver 17 for SQL Server][SQL Server]Cannot insert the value NULL into column 'ID', table 'BemaTintas.dbo.Banco'; column does not allow nulls. INSERT fails. | SQL: INSERT INTO BANCO (ATIVO, BA_IDTABELA14, BA_BANCO, NOME, BA_AGENCIA, BA_CONTA, BA_CARTEIRA, BA_CEDENTE, BA_CODIGO, BA_CPFCNPJ, BA_CONVENIO, BA_AGENCIADV, BA_INSTRUCAO)
+                VALUES (:ativo, :ba_idtabela14, :ba_banco, :nome, :ba_agencia, :ba_conta, :ba_carteira, :ba_cedente, :ba_codigo, :ba_cpfcnpj, :ba_convenio, :ba_agenciadv, :ba_instrucao)
+[30-Mar-2026 18:57:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method Database::lastInsertId() in C:\wamp64\www\ACSWeb_20\app\models\BancoModel.php:185
+Stack trace:
+#0 C:\wamp64\www\ACSWeb_20\app\controllers\BancoController.php(80): BancoModel->inserir(Array)
+#1 C:\wamp64\www\ACSWeb_20\public\index.php(143): BancoController->salvarBanco()
+#2 {main}
+  thrown in C:\wamp64\www\ACSWeb_20\app\models\BancoModel.php on line 185
+[30-Mar-2026 18:58:56 UTC] ❌ Erro: acesso negado ou dados inválidos em item filho ';teste;selprodutoestoquesimp'
+[30-Mar-2026 19:00:19 UTC] ❌ Erro: acesso negado ou dados inválidos em item filho ';teste;selprodutoestoquesimp'

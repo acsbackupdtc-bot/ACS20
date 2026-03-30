@@ -1,0 +1,194 @@
+/**
+ * public/css/principal.css
+ * Layout Unificado (Posicionamento Absoluto) e Regras de Navegação.
+ */
+
+/* ================================================== */
+/* CORREÇÃO DE CONFLITO COM LOGIN.CSS */
+/* ================================================== */
+
+body:not(.login-page) {
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+
+/* ================================================== */
+/* LAYOUT PRINCIPAL */
+/* ================================================== */
+
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: "Poppins", sans-serif; /* fonte moderna */
+    background: #f5f6f8; /* fundo neutro suave */
+}
+
+/* Container principal ocupa o espaço restante abaixo do menu (56px) */
+#main-app {
+    position: relative; 
+    height: calc(100vh - 56px); /* desconta a altura do menu */
+    width: 100%;
+    max-width: 100%;
+    padding: 0;
+}
+
+/* ================================================== */
+/* BARRA DE ABAS - ERP Moderno */
+/* ================================================== */
+
+#tabs-bar {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    width: 100%;
+    height: 45px;
+    background: linear-gradient(135deg, #e9ecef, #f8f9fa); /* gradiente leve */
+    color: #333;
+    border-bottom: 1px solid #ccc;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08); /* sombra mais suave */
+    padding: 0 .5rem;
+    overflow-x: auto;
+    z-index: 10;
+}
+
+#tabs-bar .tab-item { 
+    flex-shrink: 0;
+    padding: 0 .9rem;
+    cursor: pointer; 
+    border: none;
+    background: transparent;
+    font-size: .95rem;
+    font-weight: 500;
+    transition: all .3s ease;
+    height: 36px; 
+    line-height: 36px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #333;
+    border-radius: 6px;
+}
+
+#tabs-bar .tab-item:hover:not(.active) {
+    background: rgba(0,0,0,.05); /* hover discreto */
+    transform: translateY(-2px);
+}
+
+#tabs-bar .tab-item.active { 
+    background: #fff;
+    font-weight: 600;
+    color: var(--primary); /* usa a cor principal do sistema */
+    border-bottom: 2px solid var(--primary);
+    box-shadow: 0 2px 4px rgba(0,0,0,.05);
+}
+
+#tabs-bar .tab-title {
+    text-shadow: 0 1px 1px rgba(255,255,255,.6);
+}
+
+#tabs-bar .tab-close { 
+    margin-left: .6rem; 
+    color: #c0392b; 
+    font-weight: bold;
+    cursor: pointer;
+    transition: color .2s, transform .2s;
+}
+
+#tabs-bar .tab-close:hover {
+    color: #e74c3c;
+    transform: scale(1.2);
+}
+
+/* ================================================== */
+/* RESPONSIVIDADE */
+/* ================================================== */
+
+@media (max-width: 768px) {
+    #tabs-bar {
+        height: auto;
+        flex-wrap: wrap;
+        padding: .4rem;
+    }
+    #tabs-bar .tab-item {
+        height: 32px;
+        line-height: 32px;
+        font-size: .85rem;
+        margin-bottom: .3rem;
+    }
+}
+
+/* ================================================== */
+/* VISIBILIDADE DAS ABAS */
+/* ================================================== */
+
+.tab-page {
+    display: none;   /* todas as abas ficam escondidas por padrão */
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.tab-page.active {
+    display: block;  /* só a aba ativa aparece */
+    opacity: 1;
+}
+
+/* ================================================== */
+/* ESTILO DAS NAV-TABS INTERNAS (como em frmBanco.php) */
+/* ================================================== */
+
+.nav-tabs {
+    border-bottom: 2px solid #dee2e6;
+    gap: .5rem;
+}
+
+.nav-tabs .nav-link {
+    color: #555;
+    font-weight: 500;
+    border: none;
+    border-radius: 6px 6px 0 0;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: .4rem;
+}
+
+.nav-tabs .nav-link i {
+    color: #888;
+    transition: color 0.3s ease;
+}
+
+.nav-tabs .nav-link:hover {
+    color: var(--primary);
+    background-color: rgba(0,0,0,.05);
+}
+
+.nav-tabs .nav-link.active {
+    background-color: #fff;
+    color: var(--primary);
+    font-weight: 600;
+    border: 1px solid #dee2e6;
+    border-bottom: 2px solid var(--primary);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.nav-tabs .nav-link.active i {
+    color: var(--primary);
+}
+
+/* ================================================== */
+/* RESPONSIVIDADE DAS NAV-TABS INTERNAS */
+/* ================================================== */
+
+@media (max-width: 768px) {
+    .nav-tabs {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        scrollbar-width: thin;
+    }
+    .nav-tabs .nav-link {
+        white-space: nowrap;
+        font-size: .85rem;
+        padding: .4rem .6rem;
+    }
+}

@@ -1,0 +1,176 @@
+/**
+ * /css/home_dashboard.css
+ * Dashboard otimizado com overlay translúcido, animações e responsividade
+ */
+
+:root {
+  --primary: #3498db;
+  --secondary: #2980b9;
+  --dark: #2c3e50;
+  --gray: #7f8c8d;
+  --light: rgba(255,255,255,0.8);
+}
+
+/* Overlay principal */
+.home-dashboard-overlay {
+  position: relative;
+  width: 100%;
+  height: calc(100vh - 101px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  background: linear-gradient(rgba(255,255,255,.85), rgba(255,255,255,.9)),
+              url('/img/fundoHome.jpg') center/cover no-repeat;
+  backdrop-filter: blur(3px);
+  padding: 1rem;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* Cabeçalho */
+.home-header { margin-bottom: 1rem; animation: fadeInDown .8s ease-out; }
+.logo-container { display:flex; align-items:center; gap:.8rem; justify-content:center; }
+.logo-icon { font-size:2.2rem; color:var(--primary); animation:float 3s ease-in-out infinite; filter:drop-shadow(0 4px 8px rgba(52,152,219,.3)); }
+.system-title { font:800 2rem/1 'Segoe UI',Arial; background:linear-gradient(135deg,var(--dark),var(--primary),var(--secondary)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; margin:0; letter-spacing:-1px; }
+.system-subtitle { font:400 .9rem 'Segoe UI',Arial; color:var(--gray); margin:0; }
+
+/* Saudação */
+.user-welcome-card {
+  display:flex; align-items:center; gap:1rem;
+  background:var(--light); backdrop-filter:blur(8px);
+  padding:1rem; border-radius:12px; box-shadow:0 6px 20px rgba(0,0,0,.1);
+  margin-bottom:1.5rem; border-left:4px solid var(--primary);
+  animation:slideInLeft .7s ease-out; max-width:380px; width:90%;
+}
+.user-avatar { font-size:2rem; color:var(--primary); filter:drop-shadow(0 3px 6px rgba(52,152,219,.2)); }
+.user-info { text-align:left; flex:1; }
+.user-info h3 { margin:0 0 .4rem; color:var(--dark); font-size:1rem; font-weight:600; }
+.user-name { color:var(--secondary); font-weight:700; }
+.welcome-message { margin:0; color:var(--gray); font-size:.85rem; line-height:1.4; }
+
+/* Estatísticas em linha */
+.quick-stats {
+  display:flex; gap:1rem; flex-wrap:nowrap;
+  justify-content:center; overflow-x:auto;
+  margin-bottom:1.5rem; animation:fadeInUp .8s ease-out .2s both;
+}
+.stat-card {
+  flex:1 1 auto; min-width:160px; max-width:220px;
+  display:flex; align-items:center; gap:.8rem;
+  background:var(--light); backdrop-filter:blur(8px);
+  padding:.8rem 1.2rem; border-radius:10px;
+  box-shadow:0 4px 12px rgba(0,0,0,.1); transition:.3s;
+}
+.stat-card:hover { transform:translateY(-3px); background:rgba(255,255,255,.85); }
+
+/* Ícones dos stat-cards com balanço suave + sombra pulsante */
+.stat-icon {
+  font-size:1.6rem;
+  flex-shrink:0;
+  animation:swingCompass 3s ease-in-out infinite, glowCompass 2.5s ease-in-out infinite;
+}
+
+/* Mantém as cores originais */
+.stat-icon.success { color:#27ae60; }
+.stat-icon.primary { color:var(--primary); }
+.stat-icon.warning { color:#f39c12; }
+
+/* Ícone do escudo com pulso brilhante */
+.stat-icon.shield {
+  color:#2ecc71; /* verde segurança */
+  animation:glowShield 2.5s ease-in-out infinite;
+}
+
+.stat-number { font-weight:700; color:var(--dark); font-size:.9rem; }
+.stat-label { font-size:.75rem; color:var(--gray); font-weight:500; }
+
+/* Call to Action */
+.cta-section {
+  background:linear-gradient(135deg,var(--primary),var(--secondary));
+  backdrop-filter:blur(8px);
+  padding:2rem 2.5rem;
+  border-radius:14px;
+  color:#fff;
+  margin-bottom:1.5rem;
+  box-shadow:0 6px 20px rgba(52,152,219,.25);
+  animation:fadeInUp .8s ease-out .4s both;
+  max-width:600px;
+  width:95%;
+}
+.cta-content { display:flex; flex-direction:column; align-items:center; gap:1rem; }
+
+/* Ícone da bússola com balanço suave + sombra pulsante */
+.cta-icon {
+  font-size:2rem;
+  opacity:.9;
+  animation:swingCompass 3s ease-in-out infinite, glowCompass 2.5s ease-in-out infinite;
+}
+
+.cta-content h3 { margin:0; font-size:1.4rem; font-weight:700; text-shadow:0 1px 2px rgba(0,0,0,.2); }
+.cta-description { margin:0; font-size:1rem; line-height:1.6; opacity:.95; text-align:center; }
+.cta-features { display:flex; flex-wrap:wrap; gap:.6rem; justify-content:center; margin-top:1rem; }
+.feature-tag {
+  background:rgba(255,255,255,.2);
+  padding:.4rem .8rem;
+  border-radius:18px;
+  font-size:.9rem;
+  font-weight:500;
+  text-align:center;
+  border:1px solid rgba(255,255,255,.15);
+  transition:.2s;
+}
+.feature-tag:hover { background:rgba(255,255,255,.3); transform:scale(1.05); }
+
+/* Rodapé */
+.footer-text { color:var(--gray); font-size:.8rem; display:flex; align-items:center; gap:.5rem; font-weight:500; }
+.footer-text i { color:#27ae60; font-size:1rem; }
+
+/* Animações */
+@keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-6px)} }
+@keyframes fadeInDown { from{opacity:0;transform:translateY(-20px)} to{opacity:1;transform:translateY(0)} }
+@keyframes fadeInUp { from{opacity:0;transform:translateY(20px)} to{opacity:1;transform:translateY(0)} }
+@keyframes slideInLeft { from{opacity:0;transform:translateX(-20px)} to{opacity:1;transform:translateX(0)} }
+
+/* Balanço lateral */
+@keyframes swingCompass {
+  0%   { transform: rotate(-8deg); }
+  50%  { transform: rotate(8deg); }
+  100% { transform: rotate(-8deg); }
+}
+
+/* Sombra pulsante branca */
+@keyframes glowCompass {
+  0%, 100% { text-shadow: 0 0 4px rgba(255,255,255,.4); }
+  50%      { text-shadow: 0 0 10px rgba(255,255,255,.8); }
+}
+
+/* Pulso brilhante verde para o escudo */
+@keyframes glowShield {
+  0%, 100% { text-shadow: 0 0 6px rgba(46,204,113,.6); }
+  50%      { text-shadow: 0 0 18px rgba(46,204,113,1); }
+}
+
+/* Responsividade */
+@media (max-width:768px){
+  .home-dashboard-overlay{padding-top:2rem;}
+  .quick-stats{flex-direction:column; max-width:280px;}
+  .stat-card{width:100%; justify-content:center;}
+  .system-title{font-size:1.6rem;}
+  .logo-icon{font-size:2rem;}
+  .user-welcome-card{flex-direction:column; text-align:center; max-width:280px;}
+  .user-info{text-align:center;}
+  .cta-section{max-width:90%; padding:1.5rem;}
+  .cta-content h3{font-size:1.2rem;}
+  .cta-description{font-size:.9rem;}
+}
+@media (max-width:480px){
+  .system-title{font-size:1.4rem;}
+  .logo-icon{font-size:1.8rem;}
+  .user-welcome-card{padding:.8rem; max-width:250px;}
+  .stat-card{padding:.7rem 1rem;}
+  .home-header{margin-bottom:1rem;}
+  .cta-section{padding:1rem;}
+  .cta-content h3{font-size:1rem;}
+  .cta-description{font-size:.85rem;}
+}

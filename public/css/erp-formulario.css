@@ -1,0 +1,294 @@
+/* public/css/erp-formulario.css */
+/* FORMULÁRIO COM CARA DE ERP PROFISSIONAL */
+
+.erp-form-container {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e0e0e0;
+    overflow: hidden;
+    width: 100%;       /* ocupa toda a largura */
+    max-width: none;   /* remove limite fixo */
+    margin: 0;         /* remove centralização */
+}
+
+/* CABEÇALHO DO FORMULÁRIO ERP */
+.erp-form-header {
+    background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+    color: white;
+    padding: 16px;
+    border-bottom: 1px solid #d1d5db;
+}
+
+.erp-form-title {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.erp-form-subtitle {
+    font-size: 0.875rem;
+    opacity: 0.9;
+    margin: 2px 0 0 0;
+}
+
+/* CORPO DO FORMULÁRIO */
+.erp-form-body {
+    padding: 20px;
+}
+
+.erp-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;             /* reduzido */
+    margin-bottom: 20px;   /* reduzido */
+    width: 100%;
+}
+
+.erp-form-group {
+    display: flex;             /* label + input na mesma linha */
+    align-items: center;
+    gap: 8px;                  /* reduzido */
+    margin-bottom: 10px;       /* reduzido */
+}
+
+.erp-form-label {
+    display: inline-block;
+    margin-bottom: 0;
+    width: 120px;              /* largura fixa para alinhar */
+    font-weight: 600;
+    color: #374151;
+    font-size: 0.875rem;
+    text-align: right;
+}
+
+.erp-form-label.required::after {
+    content: " *";
+    color: #ef4444;
+}
+
+.erp-form-input,
+.erp-form-select,
+.erp-form-textarea {
+    flex: 1;
+    padding: 10px 14px;        /* reduzido */
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 0.875rem;
+    background: white;
+    transition: all 0.2s ease;
+}
+
+.erp-form-input:focus,
+.erp-form-select:focus,
+.erp-form-textarea:focus {
+    border-color: #3b82f6;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.1);
+}
+
+.erp-form-input:disabled {
+    background: #f9fafb;
+    color: #6b7280;
+    cursor: not-allowed;
+}
+
+.erp-form-textarea {
+    resize: vertical;
+    min-height: 80px;          /* reduzido */
+    font-family: inherit;
+}
+
+.erp-form-help {
+    font-size: 0.75rem;
+    color: #6b7280;
+    margin-top: 2px;
+}
+
+.erp-form-error {
+    font-size: 0.75rem;
+    color: #ef4444;
+    margin-top: 2px;
+}
+
+/* GRUPO DE BOTÕES */
+.erp-form-actions {
+    background: #f8fafc;
+    border-top: 1px solid #e5e7eb;
+    padding: 16px 20px;        /* reduzido */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.erp-form-primary-actions {
+    display: flex;
+    gap: 10px;                 /* reduzido */
+}
+
+.erp-form-secondary-actions {
+    display: flex;
+    gap: 6px;                  /* reduzido */
+}
+
+.erp-form-btn {
+    padding: 8px 16px;         /* reduzido */
+    border: 1px solid;
+    border-radius: 6px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;                  /* reduzido */
+}
+
+.erp-form-btn-primary {
+    background: #3b82f6;
+    color: white;
+    border-color: #3b82f6;
+}
+
+.erp-form-btn-primary:hover {
+    background: #2563eb;
+    border-color: #2563eb;
+}
+
+.erp-form-btn-success {
+    background: #10b981;
+    color: white;
+    border-color: #10b981;
+}
+
+.erp-form-btn-success:hover {
+    background: #059669;
+    border-color: #059669;
+}
+
+.erp-form-btn-outline {
+    background: transparent;
+    color: #374151;
+    border-color: #d1d5db;
+}
+
+.erp-form-btn-outline:hover {
+    background: #f9fafb;
+    border-color: #9ca3af;
+}
+
+.erp-form-btn-danger {
+    background: #ef4444;
+    color: white;
+    border-color: #ef4444;
+}
+
+.erp-form-btn-danger:hover {
+    background: #dc2626;
+    border-color: #dc2626;
+}
+
+/* SEÇÕES DO FORMULÁRIO */
+.erp-form-section {
+    margin-bottom: 20px;       /* reduzido */
+    padding-bottom: 16px;      /* reduzido */
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.erp-form-section-title {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 12px;       /* reduzido */
+    display: flex;
+    align-items: center;
+    gap: 6px;                  /* reduzido */
+}
+
+.erp-form-section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+/* CHECKBOX E RADIO ESTILO ERP */
+.erp-form-check {
+    display: flex;
+    align-items: center;
+    gap: 6px;                  /* reduzido */
+    margin-bottom: 6px;        /* reduzido */
+}
+
+.erp-form-check-input {
+    width: 16px;
+    height: 16px;
+    border: 1px solid #d1d5db;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.erp-form-check-label {
+    font-size: 0.875rem;
+    color: #374151;
+    cursor: pointer;
+}
+
+/* GRUPO DE CAMPOS EM LINHA */
+.erp-form-inline-group {
+    display: flex;
+    gap: 10px;                 /* reduzido */
+    align-items: flex-end;
+}
+
+.erp-form-inline-group .erp-form-group {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+    .erp-form-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;             /* reduzido */
+    }
+    
+    .erp-form-body {
+        padding: 16px;         /* reduzido */
+    }
+    
+    .erp-form-actions {
+        flex-direction: column;
+        gap: 10px;             /* reduzido */
+        align-items: stretch;
+    }
+    
+    .erp-form-primary-actions,
+    .erp-form-secondary-actions {
+        justify-content: center;
+    }
+    
+    .erp-form-inline-group {
+        flex-direction: column;
+        gap: 10px;             /* reduzido */
+    }
+}
+
+/* ESTADOS ESPECIAIS */
+.erp-form-loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.erp-form-success {
+    border-left: 4px solid #10b981;
+}
+
+.erp-form-error-state {
+    border-left: 4px solid #ef4444;
+}
+
+.erp-form-group.full-width {
+    grid-column: span 2;
+}

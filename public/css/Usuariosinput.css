@@ -1,0 +1,33 @@
+
+.listagem-container {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow-x: auto; /* Garante que a listagem seja visualizada em telas pequenas */
+}
+.tabela-dados {
+    width: 100%;
+    border-collapse: collapse; /* Deixa as bordas uniformes */
+    margin-top: 20px;
+}
+/* Estilo dos Campos Fixos (Cabeçalho) */
+.tabela-dados thead th {
+    background-color: #e8e8e8; /* Fundo cinza */
+    color: #333;
+    padding: 12px 15px;
+    text-align: left;
+    font-weight: bold;
+    border-bottom: 2px solid #ccc;
+    white-space: nowrap; 
+}
+/* Estilo dos Dados (Células) */
+.tabela-dados tbody td {
+    padding: 10px 15px;
+    border-bottom: 1px solid #ddd;
+    white-space: nowrap; 
+    font-size: 0.9em;
+}
+.tabela-dados tbody tr:hover {
+    background-color: #f0f8ff;
+}

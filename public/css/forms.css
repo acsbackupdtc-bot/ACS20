@@ -1,0 +1,185 @@
+/* public/css/forms.css - ATUALIZADO */
+
+/* CONTAINER PRINCIPAL DOS FORMS */
+.form-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* SISTEMA DE ABAS */
+.abas {
+    display: flex;
+    border-bottom: 2px solid #dee2e6;
+    margin-bottom: 20px;
+}
+
+.aba-btn {
+    padding: 12px 24px;
+    border: none;
+    background: #f8f9fa;
+    cursor: pointer;
+    border-radius: 8px 8px 0 0;
+    margin-right: 5px;
+    transition: all 0.3s ease;
+}
+
+.aba-btn.active {
+    background: #516fa3;
+    color: white;
+}
+
+.aba-pane {
+    display: none;
+}
+
+.aba-pane.active {
+    display: block;
+}
+
+/* LISTAGEM - CLASSES ESPECÍFICAS */
+.form-listagem-container {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.form-acoes-superiores {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.form-campo-pesquisa {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+}
+
+.form-btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.form-btn-novo {
+    background: #28a745;
+    color: white;
+}
+
+.form-btn-novo:hover {
+    background: #218838;
+}
+
+.form-tabela-dados {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.form-tabela-dados th,
+.form-tabela-dados td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.form-tabela-dados th {
+    background: #f8f9fa;
+    font-weight: 600;
+}
+
+.form-sem-dados {
+    text-align: center;
+    color: #6c757d;
+    font-style: italic;
+    padding: 40px !important;
+}
+
+/* FORMULÁRIO - CLASSES ESPECÍFICAS */
+.form-cadastro-container {
+    max-width: 600px;
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.form-input-group {
+    margin-bottom: 20px;
+}
+
+.form-input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #495057;
+}
+
+.form-input-field {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.form-input-field:focus {
+    border-color: #516fa3;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(81, 111, 163, 0.2);
+}
+
+.form-acoes-form {
+    display: flex;
+    gap: 10px;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #e9ecef;
+}
+
+.form-btn-salvar {
+    background: #007bff;
+    color: white;
+}
+
+.form-btn-salvar:hover {
+    background: #0056b3;
+}
+
+.form-btn-cancelar {
+    background: #6c757d;
+    color: white;
+}
+
+.form-btn-cancelar:hover {
+    background: #545b62;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+    .form-container {
+        padding: 10px;
+    }
+    
+    .abas {
+        flex-direction: column;
+    }
+    
+    .aba-btn {
+        border-radius: 4px;
+        margin-bottom: 5px;
+    }
+    
+    .form-acoes-superiores {
+        flex-direction: column;
+    }
+    
+    .form-acoes-form {
+        flex-direction: column;
+    }
+}

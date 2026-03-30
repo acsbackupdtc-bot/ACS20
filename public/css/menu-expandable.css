@@ -1,0 +1,213 @@
+/* ===== PUBLIC/CSS/MENU-EXPANDABLE.CSS ===== */
+/* CORREÇÃO: Remove APENAS a barra de rolagem horizontal */
+
+/* Dropdown principal - CORREÇÃO SIMPLES */
+.dropdown-menu {
+    max-height: 70vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    /* A transição agora é injetada via JavaScript */
+}
+
+/* Resto do seu CSS permanece EXATAMENTE igual */
+.nested-dropdown {
+    overflow: hidden;
+    display: none;
+    position: relative;
+    margin-left: 12px;
+    border-left: 2px solid #007bff;
+    padding-left: 8px;
+    background: rgba(0, 123, 255, 0.02);
+    max-height: 0;
+    opacity: 0;
+    transform: translateY(-10px);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.js-expandable.expanded + .nested-dropdown {
+    display: block;
+    max-height: 500px;
+    opacity: 1;
+    transform: translateY(0);
+    animation: slideDown 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Itens do menu - MANTÉM ORIGINAL */
+.dropdown-item.js-expandable {
+    position: relative;
+    padding-right: 30px !important;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 4px;
+    margin: 2px 4px;
+}
+
+.dropdown-item.js-expandable:hover {
+    background-color: #e3f2fd !important;
+    transform: translateX(3px);
+	transition: all 5.0s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Setinhas indicadoras com animação */
+.dropdown-item.js-expandable::after {
+    content: '▸';
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%) rotate(0deg);
+    font-size: 0.8em;
+    color: #6c757d;
+}
+
+.dropdown-item.js-expandable.expanded::after {
+    content: '▾';
+    transform: translateY(-50%) rotate(0deg);
+    color: #007bff;
+}
+
+/* Animação de "pulsar" ao expandir */
+.dropdown-item.js-expandable.expanded {
+    background-color: #f8f9fa !important;
+    font-weight: 500;
+    color: #007bff;
+}
+
+/* Subitens - MANTÉM ANIMAÇÕES ORIGINAIS */
+.nested-dropdown .dropdown-item {
+    padding: 0.5rem 1rem;
+    white-space: nowrap;
+    border: none;
+    border-radius: 3px;
+    margin: 1px 2px;
+    transform: translateX(-10px);
+    opacity: 0;
+    transition: all 0.3s ease;
+    transition-delay: 0.1s;
+}
+
+.js-expandable.expanded + .nested-dropdown .dropdown-item {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+/* Delay progressivo para os subitens */
+.js-expandable.expanded + .nested-dropdown .dropdown-item:nth-child(1) { transition-delay: 0.05s; }
+.js-expandable.expanded + .nested-dropdown .dropdown-item:nth-child(2) { transition-delay: 0.1s; }
+.js-expandable.expanded + .nested-dropdown .dropdown-item:nth-child(3) { transition-delay: 0.15s; }
+.js-expandable.expanded + .nested-dropdown .dropdown-item:nth-child(4) { transition-delay: 0.2s; }
+.js-expandable.expanded + .nested-dropdown .dropdown-item:nth-child(5) { transition-delay: 0.25s; }
+
+/* Hover nos subitens */
+.nested-dropdown .dropdown-item:hover {
+    background-color: #e3f2fd !important;
+    transform: translateX(3px) !important;
+    color: #007bff;
+}
+
+/* NÍVEL 3 - Mantém original */
+.nested-dropdown .dropdown-item.js-expandable {
+    padding-right: 25px !important;
+    font-size: 0.9em;
+}
+
+.nested-dropdown .nested-dropdown {
+    margin-left: 10px;
+    border-left-color: #28a745;
+    background: rgba(40, 167, 69, 0.02);
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.nested-dropdown .nested-dropdown .dropdown-item {
+    padding: 0.4rem 1rem;
+    font-size: 0.85em;
+    transform: translateX(-8px);
+}
+
+/* ANIMAÇÕES PRINCIPAIS - MANTÉM ORIGINAL */
+@keyframes slideDown {
+    0% {
+        max-height: 0;
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    100% {
+        max-height: 500px;
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translate3d(0, 10px, 0);
+    }
+    to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+    }
+}
+
+/* Efeito sutil no dropdown principal ao abrir */
+.dropdown-menu.show {
+    animation: fadeInUp 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Ajustes para não quebrar o layout atual */
+.nested-dropdown .dropdown-divider {
+    margin: 0.25rem 0;
+    opacity: 0;
+    transition: opacity 0.3s ease 0.2s;
+}
+
+.js-expandable.expanded + .nested-dropdown .dropdown-divider {
+    opacity: 1;
+}
+
+/* Estados de foco para acessibilidade */
+.dropdown-item.js-expandable:focus {
+    outline: 2px solid #007bff;
+    outline-offset: -2px;
+    background-color: #e3f2fd !important;
+}
+
+.nested-dropdown .dropdown-item:focus {
+    outline: 2px solid #28a745;
+    outline-offset: -2px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .nested-dropdown {
+        margin-left: 8px;
+        transition: all 0.3s ease;
+    }
+    
+    .nested-dropdown .nested-dropdown {
+        margin-left: 6px;
+    }
+    
+    .dropdown-item.js-expandable {
+        padding-right: 25px !important;
+    }
+}
+
+/* SCROLLBAR APENAS VERTICAL */
+.dropdown-menu::-webkit-scrollbar {
+    width: 6px;
+}
+
+.dropdown-menu::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+}
+
+.dropdown-menu::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 3px;
+    transition: background 0.3s ease;
+}
+
+.dropdown-menu::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}

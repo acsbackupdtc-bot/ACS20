@@ -1,0 +1,56 @@
+/**
+ * CORREÇÃO: SCROLL APENAS NO CONTAINER AZUL
+ */
+
+html, body {
+    overflow: hidden !important; /* 🔥 SEM SCROLL NA TELA */
+    height: 100vh !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+#main-app {
+    height: 100vh !important;
+    display: flex !important;
+    flex-direction: column !important;
+    overflow: hidden !important; /* 🔥 SEM SCROLL */
+}
+
+#tabs-bar {
+    flex-shrink: 0 !important;
+}
+
+/*scrool vertical*/
+#tabs-content-container {
+    flex: 1 !important;
+    min-height: 0 !important;
+    overflow-y: auto !important; /* 🔥 SCROLL VERTICAL APENAS AQUI */
+    overflow-x: hidden !important;
+    position: relative !important;
+}
+
+/* 🔥 ABAS - OCUPAM TODO O ESPAÇO DISPONÍVEL */
+.tab-page {
+    height: auto !important;
+    min-height: 100% !important;
+    width: 100% !important;
+    display: none !important;
+}
+
+.tab-page.active {
+    display: block !important;
+}
+
+/* 🔥 HOME - PREENCHER ALTURA */
+#tabs-content-container .home-dashboard-overlay {
+    min-height: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+    padding: 2rem !important;
+    box-sizing: border-box !important;
+}
+
+/* DEBUG */
